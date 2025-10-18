@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="30.dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/Title"
+        android:text="Create Account"
+        android:textColor="#03A9F4"
+        android:layout_marginTop="30dp"
+        android:textSize="20.sp"
+        android:textStyle="bold"
+        android:textAlignment="textStart" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/subTitle"
+        android:text="Please enter your details"
+       android:textColor="@color/black"
+        android:layout_marginTop="0dp"
+        android:textSize="15.sp"
+       android:textStyle="normal"
+        android:textAlignment="textStart" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/emailTV"
+        android:text="Enter Email"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="bold"
+        android:textAlignment="textStart" />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/emailET"
+        android:text="enter email"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="normal"
+        android:textAlignment="textStart" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/passwordTV"
+        android:text="Password"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="bold"
+        android:textAlignment="textStart" />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/passwordET"
+        android:text="enter password"
+        android:inputType="numberPassword"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="normal"
+        android:textAlignment="textStart" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/conPassTV"
+        android:text="Confirm Password"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="bold"
+        android:textAlignment="textStart" />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/conPassET"
+        android:text="enter confirm password"
+        android:inputType="numberPassword"
+        android:textColor="@color/black"
+        android:layout_marginTop="10dp"
+        android:textSize="15.sp"
+        android:textStyle="normal"
+        android:textAlignment="textStart" />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#2E83C7"
+        android:id="@+id/registerBtn"
+        android:text="Register"
+        android:paddingHorizontal="20.dp"
+        android:textStyle="bold"
+/>
+
+</LinearLayout>
